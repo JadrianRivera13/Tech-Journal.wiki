@@ -4,4 +4,7 @@
 
 ***
 
+# Chapter notes
+*[[Chapter 1]]
+
 # Topics
