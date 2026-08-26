@@ -1,0 +1,1 @@
+To make a section, you use 2 brackets on either side of the section title, then drop down a line, put a star, and then write what the section is titled in 2 brackets again.
