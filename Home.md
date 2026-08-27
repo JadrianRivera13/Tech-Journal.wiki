@@ -1,7 +1,7 @@
 # Jadrian's Tech Journal
 ## Course Journal
-* [[Net-150]]
-* [[Sec-250]]
+## [[Net-150]]
+## [[Sec-250]]
 
 ***
 
