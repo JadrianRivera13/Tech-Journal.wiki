@@ -2,12 +2,12 @@
 ## Course Journal
 
 ## Net-150
-* [[Labs]]
-* [[Chapter notes]]
+* [[Net-150 Labs]]
+* [[Network Chapter notes]]
 
 ## Sec-250
-* [[Labs]]
-* [[Chapter notes]]
+* [[Sec-250 Labs]]
+* [[Info sec Chapter notes]]
 
 ***
 
