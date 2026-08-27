@@ -12,4 +12,4 @@
 ***
 
 # Topics
-* [[Ethics]]
+* [[Ethics vs Legality]]
