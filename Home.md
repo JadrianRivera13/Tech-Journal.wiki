@@ -11,5 +11,5 @@
 
 ***
 
-# Topics
+## Topics
 * [[Ethics vs Legality]]
