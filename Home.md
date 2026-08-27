@@ -1,5 +1,5 @@
 # Jadrian's Tech Journal
-## Course Journal
+## Course Journals
 
 ## Net-150
 * [[Net-150 Labs]]
