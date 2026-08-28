@@ -1,4 +1,4 @@
-## Layer 7 : Application layer (any app)
+## Layer 7 : Application layer
           The data computers are sending/receiving
 ## Layer 6: Presentation Layer
          Encrypting, compression
