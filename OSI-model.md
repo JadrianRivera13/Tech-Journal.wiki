@@ -1,9 +1,9 @@
 ## Layer 7 : Application layer
           The data computers are sending/receiving
 ## Layer 6: Presentation Layer
-         Encrypting, compression
+         Encryption and compression
 ## Layer 5: Session layer
-         Initiation of communicatio
+         Initiation of communication
 ## Layer 4: Transport Layer
          Ports for data categorization 
 ## Layer 3: Network layer 
