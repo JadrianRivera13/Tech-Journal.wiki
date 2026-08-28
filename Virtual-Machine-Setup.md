@@ -1,0 +1,1 @@
+I had to install wireshark on Win 10, and changed the password. I did not end up changing the pass word for Kali, but I will do that later.
