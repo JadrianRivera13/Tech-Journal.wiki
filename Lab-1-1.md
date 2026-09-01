@@ -4,9 +4,9 @@ In this lab, I used different commands to get information about my VMs connectiv
 
 **ipconfig command:** gives you basic information about your network, if used with /all, it gives more details about your NIC and other ways of connections if applicable
 
-*IP: 10.0.17.47
-*Subnet mask: 255.255.255.0
-*Default gateway: 10.0.17.2
+* IP: 10.0.17.47
+* Subnet mask: 255.255.255.0
+* Default gateway: 10.0.17.2
 
 
 
