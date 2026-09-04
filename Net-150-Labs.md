@@ -2,3 +2,4 @@
 * [[Virtual Machine Setup]]
 * [[Lab 1_1]]
 * [[Lab 2-1]]
+* [[Lab 2_2]]
