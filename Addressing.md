@@ -1,5 +1,6 @@
 ## MAC addressing
 
+* MAC addressing is a code that is given to each NIC of a machine by its vendor
 * First 6 hexadecimal codes indicate vendor of NIC
 * Last 6 are unique to machine
 * MAC addressing is layer 2 (data link)
