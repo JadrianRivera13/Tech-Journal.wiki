@@ -1,4 +1,4 @@
-*Wi-Fi is an abbreviated name for the Wi-fi alliance but also stands for Wireless Fidelity
+* Wi-Fi is an abbreviated name for the Wi-fi alliance but also stands for Wireless Fidelity
 
 ****
 ## Wireless standards
