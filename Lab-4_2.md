@@ -4,7 +4,7 @@ I used cisco packet tracer to practice subnetting. I had 3 (technically 5 becaus
 
 ****
 
-## **Lab notes***
+## **Lab notes**
 * Had to save multiple times because cisco kept crashing
 * I didn't realize the routers had already been configured with an IP until my 3rd reset
 * To do a PDU, click on the envelope, then the sender and recipient
