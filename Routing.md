@@ -1,0 +1,9 @@
+## **Static Routing**
+Sets the routes for the router manually. This is good for smaller networks as there aren’t as many routers, but for bigger networks you’ll want to use a different method
+
+## **IGP**
+Interior Gateway Protocols are protocols that route within systems. Examples are OSPF and RIPv2
+
+## **OSPF** 
+Open Shortest Path First is a routing protocol that 
+
