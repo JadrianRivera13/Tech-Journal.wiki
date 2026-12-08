@@ -1,3 +1,6 @@
 * [[OSI Model]]
 * [[Addressing]]
 * [[Protocols]]
+* [[Useful commands]]
+* [[Routing]]
+* [[WiFi]]
