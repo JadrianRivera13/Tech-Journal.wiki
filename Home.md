@@ -15,4 +15,4 @@
 * [[Ethics vs Legality]]
 * [[OSI model]]
 * [[Addressing]]
-* [[study guide]]
+* [[Study guide]]
