@@ -7,3 +7,5 @@ HyperText Transfer Protocol is the protocol for web traffic and uses port 80. HT
 ## **DHCP**
 Dynamic Host Configuration Protocol 
 Leases IP addresses to hosts for a certain period of time before requiring them to renew their lease on their address. If they do not connect to the server within the period of time before the lease expires the address will be given away. The protocol uses UDP 67 for requests and 68 for replies
+
+## **
