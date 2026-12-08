@@ -13,5 +13,4 @@
 
 ## Topics
 * [[Ethics vs Legality]]
-* [[Addressing]]
 * [[Study guide]]
