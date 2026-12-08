@@ -3,3 +3,4 @@ Service Set Identifier is the name of the WiFi network. Turn off SSID broadcast 
 
 ## **WAP**
 Wireless Access Point or WAP allows wireless devices like laptops and phones to connected to the WiFi network.
+
