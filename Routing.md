@@ -5,5 +5,8 @@ Sets the routes for the router manually. This is good for smaller networks as th
 Interior Gateway Protocols are protocols that route within systems. Examples are OSPF and RIPv2
 
 ## **OSPF** 
-Open Shortest Path First is a routing protocol that 
+Open Shortest Path First is a routing protocol that segments the network into different areas and maps the network
+
+## **RIPv2**
+Routing by rumor, every
 
